@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>HTML 5 Boilerplate</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/80c1c40743.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+<div id="setup-modal" class="modal">
+  <div class="modal-content">
+    <h2>Welcome to The Beaver Inn!</h2>
+    <p>Manage your inn and grow your business for your animal patrons.</p>
+    <form id="setup-form">
+      <label>Owner Name:</label>
+      <input type="text" id="owner-name" placeholder="e.g., Ben Beaver" required>
+      
+      <label>Inn Name:</label>
+      <input type="text" id="inn-name" placeholder="e.g., The Busy Beaver" required>
+      
+      <label>Choose Portrait:</label>
+      <div class="portrait-options">
+        <div class="portrait-choice">
+          <img src="./assets/images/owners/bard.png" alt="Bard" class="portrait-image">
+          <label class="portrait-label"><input type="radio" name="portrait" value="./assets/images/owners/bard.png"> Bard</label>
+        </div>
+        <div class="portrait-choice">
+          <img src="./assets/images/owners/brewer.png" alt="Brewer" class="portrait-image">
+          <label class="portrait-label"><input type="radio" name="portrait" value="./assets/images/owners/brewer.png"> Brewer</label>
+        </div>
+        <div class="portrait-choice">
+          <img src="./assets/images/owners/chef.png" alt="Chef" class="portrait-image">
+          <label class="portrait-label"><input type="radio" name="portrait" value="./assets/images/owners/chef.png"> Chef</label>
+        </div>
+        <div class="portrait-choice">
+          <img src="./assets/images/owners/farmer.png" alt="Farmer" class="portrait-image">
+          <label class="portrait-label"><input type="radio" name="portrait" value="./assets/images/owners/farmer.png"> Farmer</label>
+        </div>
+        <div class="portrait-choice">
+          <img src="./assets/images/owners/gambler.png" alt="Gambler" class="portrait-image">
+          <label class="portrait-label"><input type="radio" name="portrait" value="./assets/images/owners/gambler.png"> Gambler</label>
+        </div>
+        <div class="portrait-choice">
+          <img src="./assets/images/owners/keeper.png" alt="Keeper" class="portrait-image">
+          <label class="portrait-label"><input type="radio" name="portrait" value="./assets/images/owners/keeper.png"> Keeper</label>
+        </div>
+      </div>        
+
+      <button type="submit">Start Game</button>
+    </form>
+  </div>
+</div>
+    <audio id="bg-audio" loop>
+      <source src="./assets/audio/tavern_bg_music.mp3" type="audio/mpeg">
+    </audio>
+    <div class id="fieldContainer">
+        <div id="fields"></div>
+    </div>
+    <div class id="innContainer">
+        <div id="inn"></div>
+    </div>
+    <div id="stats">
+        <p id="money">Money: $500</p>
+        <p id="popularity">Popularity: 1</p>
+        <p id="popularity-points">Popularity Points: 0</p>
+        <p id="total-points">Total Points: 0</p>
+    </div>
+    <div id="innInfo">
+        <p id="inn-name">Inn Name: The Beaver Inn</p>
+        <p id="owner-name">Owner: Ben Beaver</p>
+    </div>
+    <div id="buttons">
+        <button id="start-btn" type="button" onclick="startGame()">Start Game</button>
+        <button id="reset-btn" type="button" onclick="resetGame()">Reset Game</button> 
+    </div>
+    <div class="audio-controls">
+      <button id="play-btn" type="button" onclick="playAudio()">▶ Play</button>
+      <button id="pause-btn" type="button" onclick="pauseAudio()">⏸ Pause</button>
+    </div>
+
+    <script src="gameState.js"></script>
+    <script src="main.js"></script>
+    <script src="audio.js"></script>
+  </body>
+</html>

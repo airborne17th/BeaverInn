@@ -1,0 +1,89 @@
+.audio-controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+button {
+  padding: 0.75rem 1rem;
+  border: 1px solid #444;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+}
+
+button:hover {
+  background: #333;
+}
+
+button.active {
+  background: #5f9bff;
+  border-color: #4d84e6;
+}
+
+button:focus {
+  outline: 2px solid #5f9bff;
+  outline-offset: 2px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  z-index: 1000;
+  animation: slideIn 0.3s ease;
+}
+
+.toast-success { background: #4caf50; color: white; }
+.toast-error { background: #f44336; color: white; }
+.toast-info { background: #2196f3; color: white; }
+
+@keyframes slideIn {
+  from { transform: translateX(400px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.portrait-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+
+.portrait-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.portrait-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 2px solid #444;
+  border-radius: 0.5rem;
+  background: #111;
+}
+
+.portrait-image:hover {
+  border-color: #5f9bff;
+  box-shadow: 0 0 8px rgba(95, 155, 255, 0.3);
+}
+
+.portrait-choice input[type="radio"] {
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+
+.portrait-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.95rem;
+}

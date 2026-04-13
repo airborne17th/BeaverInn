@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>HTML 5 Boilerplate</title>
+    <title>The Beaver Inn</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://kit.fontawesome.com/80c1c40743.js" crossorigin="anonymous"></script>
   </head>
@@ -61,27 +61,54 @@
     <div class id="innContainer">
         <div id="inn"></div>
     </div>
-    <div id="stats">
+    <div id="stats" class="hidden">
         <p id="money">Money: $500</p>
         <p id="popularity">Popularity: 1</p>
         <p id="popularity-points">Popularity Points: 0</p>
         <p id="total-points">Total Points: 0</p>
     </div>
-    <div id="innInfo">
+    <div id="innInfo" class="hidden">
         <p id="inn-name">Inn Name: The Beaver Inn</p>
         <p id="owner-name">Owner: Ben Beaver</p>
     </div>
-    <div id="buttons">
-        <button id="start-btn" type="button" onclick="startGame()">Start Game</button>
-        <button id="reset-btn" type="button" onclick="resetGame()">Reset Game</button> 
+    <div id="displayGameArea" class="hidden">
+        <div id="patrons"></div>
+        <div id="menu"></div>
+        <div id="fields"></div>
+        <div id="inn"></div>
+    </div>
+    <div id="gameControls" class="hidden">
+      <button id="view-patrons-btn" type="button" onclick="viewPatrons()">View Patrons Deck</button>
+      <button id="view-rooms-btn" type="button" onclick="toggleRoomsView()">View Rooms</button>
+      <button id="build" type="button" onclick="build()">Build</button>
+      <button id="upgrade" type="button" onclick="upgrade()">Upgrade</button>
+      <button id="next-day-btn" type="button" onclick="nextDay()">Next Day</button>
+      <button id="reset-btn" type="button" onclick="resetGame()">Reset Game</button> 
+    </div>
+
+    <div id="rooms-container" class="rooms-container hidden">
+      <div class="rooms-header">
+        <h2>Rooms & Fields</h2>
+        <button class="close-btn" onclick="toggleRoomsView()">✕</button>
+      </div>
+      <div class="rooms-content">
+        <div id="rooms-list" class="rooms-list">
+          <!-- Room list will be populated here -->
+        </div>
+        <div id="rooms-canvas-container" class="rooms-canvas-container">
+          <canvas id="rooms-canvas"></canvas>
+        </div>
+      </div>
     </div>
     <div class="audio-controls">
       <button id="play-btn" type="button" onclick="playAudio()">▶ Play</button>
       <button id="pause-btn" type="button" onclick="pauseAudio()">⏸ Pause</button>
     </div>
-
+    <foooter>
+        <p>Created by John Kyker.</p>
+    </foooter>
+  </body>
     <script src="gameState.js"></script>
     <script src="main.js"></script>
     <script src="audio.js"></script>
-  </body>
 </html>

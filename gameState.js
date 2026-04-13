@@ -83,6 +83,7 @@ function newGame() {
         potatoes: 0,
         coffeeBeans: 0
     };
+    gameActive = true;
 }
 
 function saveGame() {
@@ -106,6 +107,9 @@ function resetGame() {
         localStorage.removeItem("beaverInnSave");
         newGame();
         showToast("Game reset successfully!", "success");
+        if (typeof setGameActive === 'function') {
+            setGameActive(false);
+        }
     }
 }
 
